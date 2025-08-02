@@ -1,0 +1,1590 @@
+2025-08-02 20:06:06,968:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:06:06,968:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:06:06,968:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:06:06,968:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:09:36,941:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:09:36,941:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:09:36,941:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:09:36,941:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:09:37,440:INFO:Initializing load_model()
+2025-08-02 20:09:37,440:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:11:18,725:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:11:18,725:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:11:18,725:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:11:18,725:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:11:19,231:INFO:PyCaret ClassificationExperiment
+2025-08-02 20:11:19,231:INFO:Logging name: clf-default-name
+2025-08-02 20:11:19,231:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2025-08-02 20:11:19,231:INFO:version 3.3.2
+2025-08-02 20:11:19,231:INFO:Initializing setup()
+2025-08-02 20:11:19,231:INFO:self.USI: ecdb
+2025-08-02 20:11:19,231:INFO:self._variable_keys: {'_ml_usecase', '_available_plots', 'X_test', 'USI', 'y', 'logging_param', 'log_plots_param', 'target_param', 'fix_imbalance', 'is_multiclass', 'y_test', 'exp_id', 'fold_shuffle_param', 'gpu_param', 'fold_generator', 'y_train', 'fold_groups_param', 'X_train', 'data', 'memory', 'html_param', 'gpu_n_jobs_param', 'seed', 'n_jobs_param', 'exp_name_log', 'idx', 'pipeline', 'X'}
+2025-08-02 20:11:19,231:INFO:Checking environment
+2025-08-02 20:11:19,231:INFO:python_version: 3.11.9
+2025-08-02 20:11:19,231:INFO:python_build: ('tags/v3.11.9:de54cf5', 'Apr  2 2024 10:12:12')
+2025-08-02 20:11:19,231:INFO:machine: AMD64
+2025-08-02 20:11:19,247:INFO:platform: Windows-10-10.0.26100-SP0
+2025-08-02 20:11:19,247:INFO:Memory: svmem(total=16768004096, available=2669150208, percent=84.1, used=14098853888, free=2669150208)
+2025-08-02 20:11:19,247:INFO:Physical Core: 14
+2025-08-02 20:11:19,247:INFO:Logical Core: 20
+2025-08-02 20:11:19,247:INFO:Checking libraries
+2025-08-02 20:11:19,247:INFO:System:
+2025-08-02 20:11:19,247:INFO:    python: 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+2025-08-02 20:11:19,247:INFO:executable: C:\Users\Noure\AppData\Local\Programs\Python\Python311\python.exe
+2025-08-02 20:11:19,247:INFO:   machine: Windows-10-10.0.26100-SP0
+2025-08-02 20:11:19,247:INFO:PyCaret required dependencies:
+2025-08-02 20:11:19,343:INFO:                 pip: 25.1.1
+2025-08-02 20:11:19,343:INFO:          setuptools: 65.5.0
+2025-08-02 20:11:19,343:INFO:             pycaret: 3.3.2
+2025-08-02 20:11:19,343:INFO:             IPython: 9.4.0
+2025-08-02 20:11:19,343:INFO:          ipywidgets: 8.1.7
+2025-08-02 20:11:19,343:INFO:                tqdm: 4.67.1
+2025-08-02 20:11:19,343:INFO:               numpy: 1.26.4
+2025-08-02 20:11:19,343:INFO:              pandas: 2.1.4
+2025-08-02 20:11:19,343:INFO:              jinja2: 3.1.6
+2025-08-02 20:11:19,343:INFO:               scipy: 1.11.4
+2025-08-02 20:11:19,343:INFO:              joblib: 1.3.2
+2025-08-02 20:11:19,343:INFO:             sklearn: 1.4.2
+2025-08-02 20:11:19,343:INFO:                pyod: 2.0.5
+2025-08-02 20:11:19,343:INFO:            imblearn: 0.13.0
+2025-08-02 20:11:19,343:INFO:   category_encoders: 2.7.0
+2025-08-02 20:11:19,343:INFO:            lightgbm: 4.6.0
+2025-08-02 20:11:19,343:INFO:               numba: 0.61.2
+2025-08-02 20:11:19,343:INFO:            requests: 2.32.3
+2025-08-02 20:11:19,343:INFO:          matplotlib: 3.7.5
+2025-08-02 20:11:19,343:INFO:          scikitplot: 0.3.7
+2025-08-02 20:11:19,343:INFO:         yellowbrick: 1.5
+2025-08-02 20:11:19,343:INFO:              plotly: 5.24.1
+2025-08-02 20:11:19,343:INFO:    plotly-resampler: Not installed
+2025-08-02 20:11:19,343:INFO:             kaleido: 1.0.0
+2025-08-02 20:11:19,343:INFO:           schemdraw: 0.15
+2025-08-02 20:11:19,343:INFO:         statsmodels: 0.14.4
+2025-08-02 20:11:19,343:INFO:              sktime: 0.26.0
+2025-08-02 20:11:19,343:INFO:               tbats: 1.1.3
+2025-08-02 20:11:19,343:INFO:            pmdarima: 2.0.4
+2025-08-02 20:11:19,343:INFO:              psutil: 7.0.0
+2025-08-02 20:11:19,343:INFO:          markupsafe: 3.0.2
+2025-08-02 20:11:19,343:INFO:             pickle5: Not installed
+2025-08-02 20:11:19,343:INFO:         cloudpickle: 3.1.1
+2025-08-02 20:11:19,343:INFO:         deprecation: 2.1.0
+2025-08-02 20:11:19,343:INFO:              xxhash: 3.5.0
+2025-08-02 20:11:19,343:INFO:           wurlitzer: Not installed
+2025-08-02 20:11:19,343:INFO:PyCaret optional dependencies:
+2025-08-02 20:11:19,422:INFO:                shap: 0.47.2
+2025-08-02 20:11:19,422:INFO:           interpret: Not installed
+2025-08-02 20:11:19,422:INFO:                umap: Not installed
+2025-08-02 20:11:19,422:INFO:     ydata_profiling: Not installed
+2025-08-02 20:11:19,422:INFO:  explainerdashboard: Not installed
+2025-08-02 20:11:19,422:INFO:             autoviz: Not installed
+2025-08-02 20:11:19,422:INFO:           fairlearn: Not installed
+2025-08-02 20:11:19,422:INFO:          deepchecks: Not installed
+2025-08-02 20:11:19,422:INFO:             xgboost: 3.0.1
+2025-08-02 20:11:19,422:INFO:            catboost: Not installed
+2025-08-02 20:11:19,422:INFO:              kmodes: Not installed
+2025-08-02 20:11:19,422:INFO:             mlxtend: Not installed
+2025-08-02 20:11:19,422:INFO:       statsforecast: Not installed
+2025-08-02 20:11:19,422:INFO:        tune_sklearn: Not installed
+2025-08-02 20:11:19,422:INFO:                 ray: Not installed
+2025-08-02 20:11:19,422:INFO:            hyperopt: Not installed
+2025-08-02 20:11:19,422:INFO:              optuna: Not installed
+2025-08-02 20:11:19,422:INFO:               skopt: Not installed
+2025-08-02 20:11:19,422:INFO:              mlflow: Not installed
+2025-08-02 20:11:19,422:INFO:              gradio: Not installed
+2025-08-02 20:11:19,422:INFO:             fastapi: Not installed
+2025-08-02 20:11:19,422:INFO:             uvicorn: Not installed
+2025-08-02 20:11:19,422:INFO:              m2cgen: Not installed
+2025-08-02 20:11:19,422:INFO:           evidently: Not installed
+2025-08-02 20:11:19,422:INFO:               fugue: Not installed
+2025-08-02 20:11:19,422:INFO:           streamlit: 1.45.1
+2025-08-02 20:11:19,422:INFO:             prophet: Not installed
+2025-08-02 20:11:19,422:INFO:None
+2025-08-02 20:11:19,422:INFO:Set up data.
+2025-08-02 20:11:19,438:INFO:Set up folding strategy.
+2025-08-02 20:11:19,438:INFO:Set up train/test split.
+2025-08-02 20:11:19,438:INFO:Set up index.
+2025-08-02 20:11:19,438:INFO:Assigning column types.
+2025-08-02 20:11:19,443:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-08-02 20:11:19,454:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-02 20:11:19,454:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-02 20:11:19,470:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,470:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,502:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-08-02 20:11:19,502:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-02 20:11:19,518:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,518:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,518:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-08-02 20:11:19,544:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-02 20:11:19,550:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,550:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,582:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2025-08-02 20:11:19,584:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,651:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,651:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2025-08-02 20:11:19,695:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,695:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,729:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,729:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,740:INFO:Preparing preprocessing pipeline...
+2025-08-02 20:11:19,740:INFO:Set up simple imputation.
+2025-08-02 20:11:19,751:INFO:Finished creating preprocessing pipeline.
+2025-08-02 20:11:19,751:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\Noure\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer',
+                 TransformerWrapper(exclude=None, include=[],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='most_frequent')))],
+         verbose=False)
+2025-08-02 20:11:19,751:INFO:Creating final display dataframe.
+2025-08-02 20:11:19,784:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target           Outcome
+2                   Target type            Binary
+3           Original data shape          (768, 9)
+4        Transformed data shape          (768, 9)
+5   Transformed train set shape          (537, 9)
+6    Transformed test set shape          (231, 9)
+7              Numeric features                 8
+8                    Preprocess              True
+9               Imputation type            simple
+10           Numeric imputation              mean
+11       Categorical imputation              mode
+12               Fold Generator   StratifiedKFold
+13                  Fold Number                10
+14                     CPU Jobs                -1
+15                      Use GPU             False
+16               Log Experiment             False
+17              Experiment Name  clf-default-name
+18                          USI              ecdb
+2025-08-02 20:11:19,825:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,825:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,861:INFO:Soft dependency imported: xgboost: 3.0.1
+2025-08-02 20:11:19,861:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-08-02 20:11:19,861:INFO:setup() successfully completed in 0.65s...............
+2025-08-02 20:11:19,861:INFO:Initializing compare_models()
+2025-08-02 20:11:19,861:INFO:compare_models(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, include=None, exclude=None, fold=None, round=4, cross_validation=True, sort=Accuracy, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'Accuracy', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'probability_threshold': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.classification.oop.ClassificationExperiment'>})
+2025-08-02 20:11:19,861:INFO:Checking exceptions
+2025-08-02 20:11:19,861:INFO:Preparing display monitor
+2025-08-02 20:11:19,873:INFO:Initializing Logistic Regression
+2025-08-02 20:11:19,873:INFO:Total runtime is 0.0 minutes
+2025-08-02 20:11:19,873:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:19,873:INFO:Initializing create_model()
+2025-08-02 20:11:19,873:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=lr, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:19,873:INFO:Checking exceptions
+2025-08-02 20:11:19,873:INFO:Importing libraries
+2025-08-02 20:11:19,873:INFO:Copying training dataset
+2025-08-02 20:11:19,873:INFO:Defining folds
+2025-08-02 20:11:19,873:INFO:Declaring metric variables
+2025-08-02 20:11:19,873:INFO:Importing untrained model
+2025-08-02 20:11:19,873:INFO:Logistic Regression Imported successfully
+2025-08-02 20:11:19,873:INFO:Starting cross validation
+2025-08-02 20:11:19,873:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:22,773:INFO:Calculating mean and std
+2025-08-02 20:11:22,777:INFO:Creating metrics dataframe
+2025-08-02 20:11:22,780:INFO:Uploading results into container
+2025-08-02 20:11:22,781:INFO:Uploading model into container now
+2025-08-02 20:11:22,781:INFO:_master_model_container: 1
+2025-08-02 20:11:22,781:INFO:_display_container: 2
+2025-08-02 20:11:22,782:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-02 20:11:22,782:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:22,854:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:22,854:INFO:Creating metrics dataframe
+2025-08-02 20:11:22,857:INFO:Initializing K Neighbors Classifier
+2025-08-02 20:11:22,857:INFO:Total runtime is 0.04973155657450358 minutes
+2025-08-02 20:11:22,857:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:22,857:INFO:Initializing create_model()
+2025-08-02 20:11:22,857:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=knn, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:22,857:INFO:Checking exceptions
+2025-08-02 20:11:22,857:INFO:Importing libraries
+2025-08-02 20:11:22,857:INFO:Copying training dataset
+2025-08-02 20:11:22,859:INFO:Defining folds
+2025-08-02 20:11:22,859:INFO:Declaring metric variables
+2025-08-02 20:11:22,860:INFO:Importing untrained model
+2025-08-02 20:11:22,860:INFO:K Neighbors Classifier Imported successfully
+2025-08-02 20:11:22,860:INFO:Starting cross validation
+2025-08-02 20:11:22,860:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:25,425:INFO:Calculating mean and std
+2025-08-02 20:11:25,426:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,430:INFO:Uploading results into container
+2025-08-02 20:11:25,430:INFO:Uploading model into container now
+2025-08-02 20:11:25,431:INFO:_master_model_container: 2
+2025-08-02 20:11:25,431:INFO:_display_container: 2
+2025-08-02 20:11:25,431:INFO:KNeighborsClassifier(algorithm='auto', leaf_size=30, metric='minkowski',
+                     metric_params=None, n_jobs=-1, n_neighbors=5, p=2,
+                     weights='uniform')
+2025-08-02 20:11:25,432:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:25,537:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:25,537:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,540:INFO:Initializing Naive Bayes
+2025-08-02 20:11:25,540:INFO:Total runtime is 0.09444618622461955 minutes
+2025-08-02 20:11:25,540:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:25,540:INFO:Initializing create_model()
+2025-08-02 20:11:25,540:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=nb, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:25,540:INFO:Checking exceptions
+2025-08-02 20:11:25,540:INFO:Importing libraries
+2025-08-02 20:11:25,540:INFO:Copying training dataset
+2025-08-02 20:11:25,542:INFO:Defining folds
+2025-08-02 20:11:25,542:INFO:Declaring metric variables
+2025-08-02 20:11:25,542:INFO:Importing untrained model
+2025-08-02 20:11:25,542:INFO:Naive Bayes Imported successfully
+2025-08-02 20:11:25,542:INFO:Starting cross validation
+2025-08-02 20:11:25,543:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:25,578:INFO:Calculating mean and std
+2025-08-02 20:11:25,578:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,579:INFO:Uploading results into container
+2025-08-02 20:11:25,579:INFO:Uploading model into container now
+2025-08-02 20:11:25,580:INFO:_master_model_container: 3
+2025-08-02 20:11:25,580:INFO:_display_container: 2
+2025-08-02 20:11:25,580:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2025-08-02 20:11:25,580:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:25,642:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:25,642:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,644:INFO:Initializing Decision Tree Classifier
+2025-08-02 20:11:25,644:INFO:Total runtime is 0.09618196487426758 minutes
+2025-08-02 20:11:25,644:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:25,645:INFO:Initializing create_model()
+2025-08-02 20:11:25,645:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=dt, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:25,645:INFO:Checking exceptions
+2025-08-02 20:11:25,645:INFO:Importing libraries
+2025-08-02 20:11:25,645:INFO:Copying training dataset
+2025-08-02 20:11:25,647:INFO:Defining folds
+2025-08-02 20:11:25,647:INFO:Declaring metric variables
+2025-08-02 20:11:25,647:INFO:Importing untrained model
+2025-08-02 20:11:25,647:INFO:Decision Tree Classifier Imported successfully
+2025-08-02 20:11:25,647:INFO:Starting cross validation
+2025-08-02 20:11:25,648:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:25,694:INFO:Calculating mean and std
+2025-08-02 20:11:25,694:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,694:INFO:Uploading results into container
+2025-08-02 20:11:25,694:INFO:Uploading model into container now
+2025-08-02 20:11:25,694:INFO:_master_model_container: 4
+2025-08-02 20:11:25,694:INFO:_display_container: 2
+2025-08-02 20:11:25,694:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, random_state=123, splitter='best')
+2025-08-02 20:11:25,694:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:25,764:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:25,764:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,766:INFO:Initializing SVM - Linear Kernel
+2025-08-02 20:11:25,766:INFO:Total runtime is 0.0982192595799764 minutes
+2025-08-02 20:11:25,766:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:25,766:INFO:Initializing create_model()
+2025-08-02 20:11:25,766:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=svm, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:25,767:INFO:Checking exceptions
+2025-08-02 20:11:25,767:INFO:Importing libraries
+2025-08-02 20:11:25,767:INFO:Copying training dataset
+2025-08-02 20:11:25,769:INFO:Defining folds
+2025-08-02 20:11:25,769:INFO:Declaring metric variables
+2025-08-02 20:11:25,769:INFO:Importing untrained model
+2025-08-02 20:11:25,769:INFO:SVM - Linear Kernel Imported successfully
+2025-08-02 20:11:25,769:INFO:Starting cross validation
+2025-08-02 20:11:25,770:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:25,799:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:25,802:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:25,816:INFO:Calculating mean and std
+2025-08-02 20:11:25,816:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,817:INFO:Uploading results into container
+2025-08-02 20:11:25,818:INFO:Uploading model into container now
+2025-08-02 20:11:25,818:INFO:_master_model_container: 5
+2025-08-02 20:11:25,818:INFO:_display_container: 2
+2025-08-02 20:11:25,818:INFO:SGDClassifier(alpha=0.0001, average=False, class_weight=None,
+              early_stopping=False, epsilon=0.1, eta0=0.001, fit_intercept=True,
+              l1_ratio=0.15, learning_rate='optimal', loss='hinge',
+              max_iter=1000, n_iter_no_change=5, n_jobs=-1, penalty='l2',
+              power_t=0.5, random_state=123, shuffle=True, tol=0.001,
+              validation_fraction=0.1, verbose=0, warm_start=False)
+2025-08-02 20:11:25,818:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:25,878:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:25,879:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,880:INFO:Initializing Ridge Classifier
+2025-08-02 20:11:25,881:INFO:Total runtime is 0.1001274585723877 minutes
+2025-08-02 20:11:25,881:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:25,881:INFO:Initializing create_model()
+2025-08-02 20:11:25,881:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=ridge, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:25,881:INFO:Checking exceptions
+2025-08-02 20:11:25,881:INFO:Importing libraries
+2025-08-02 20:11:25,881:INFO:Copying training dataset
+2025-08-02 20:11:25,883:INFO:Defining folds
+2025-08-02 20:11:25,883:INFO:Declaring metric variables
+2025-08-02 20:11:25,883:INFO:Importing untrained model
+2025-08-02 20:11:25,883:INFO:Ridge Classifier Imported successfully
+2025-08-02 20:11:25,883:INFO:Starting cross validation
+2025-08-02 20:11:25,883:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:25,940:INFO:Calculating mean and std
+2025-08-02 20:11:25,940:INFO:Creating metrics dataframe
+2025-08-02 20:11:25,941:INFO:Uploading results into container
+2025-08-02 20:11:25,941:INFO:Uploading model into container now
+2025-08-02 20:11:25,941:INFO:_master_model_container: 6
+2025-08-02 20:11:25,941:INFO:_display_container: 2
+2025-08-02 20:11:25,941:INFO:RidgeClassifier(alpha=1.0, class_weight=None, copy_X=True, fit_intercept=True,
+                max_iter=None, positive=False, random_state=123, solver='auto',
+                tol=0.0001)
+2025-08-02 20:11:25,941:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:26,001:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:26,001:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,004:INFO:Initializing Random Forest Classifier
+2025-08-02 20:11:26,004:INFO:Total runtime is 0.1021827737490336 minutes
+2025-08-02 20:11:26,004:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:26,004:INFO:Initializing create_model()
+2025-08-02 20:11:26,004:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=rf, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:26,004:INFO:Checking exceptions
+2025-08-02 20:11:26,004:INFO:Importing libraries
+2025-08-02 20:11:26,004:INFO:Copying training dataset
+2025-08-02 20:11:26,006:INFO:Defining folds
+2025-08-02 20:11:26,006:INFO:Declaring metric variables
+2025-08-02 20:11:26,006:INFO:Importing untrained model
+2025-08-02 20:11:26,007:INFO:Random Forest Classifier Imported successfully
+2025-08-02 20:11:26,007:INFO:Starting cross validation
+2025-08-02 20:11:26,007:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:26,272:INFO:Calculating mean and std
+2025-08-02 20:11:26,272:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,272:INFO:Uploading results into container
+2025-08-02 20:11:26,272:INFO:Uploading model into container now
+2025-08-02 20:11:26,272:INFO:_master_model_container: 7
+2025-08-02 20:11:26,272:INFO:_display_container: 2
+2025-08-02 20:11:26,272:INFO:RandomForestClassifier(bootstrap=True, ccp_alpha=0.0, class_weight=None,
+                       criterion='gini', max_depth=None, max_features='sqrt',
+                       max_leaf_nodes=None, max_samples=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                       oob_score=False, random_state=123, verbose=0,
+                       warm_start=False)
+2025-08-02 20:11:26,272:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:26,335:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:26,336:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,337:INFO:Initializing Quadratic Discriminant Analysis
+2025-08-02 20:11:26,337:INFO:Total runtime is 0.10773855447769165 minutes
+2025-08-02 20:11:26,337:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:26,337:INFO:Initializing create_model()
+2025-08-02 20:11:26,337:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=qda, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:26,337:INFO:Checking exceptions
+2025-08-02 20:11:26,337:INFO:Importing libraries
+2025-08-02 20:11:26,337:INFO:Copying training dataset
+2025-08-02 20:11:26,337:INFO:Defining folds
+2025-08-02 20:11:26,337:INFO:Declaring metric variables
+2025-08-02 20:11:26,337:INFO:Importing untrained model
+2025-08-02 20:11:26,337:INFO:Quadratic Discriminant Analysis Imported successfully
+2025-08-02 20:11:26,337:INFO:Starting cross validation
+2025-08-02 20:11:26,337:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:26,381:INFO:Calculating mean and std
+2025-08-02 20:11:26,381:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,383:INFO:Uploading results into container
+2025-08-02 20:11:26,383:INFO:Uploading model into container now
+2025-08-02 20:11:26,383:INFO:_master_model_container: 8
+2025-08-02 20:11:26,383:INFO:_display_container: 2
+2025-08-02 20:11:26,384:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2025-08-02 20:11:26,384:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:26,450:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:26,450:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,452:INFO:Initializing Ada Boost Classifier
+2025-08-02 20:11:26,452:INFO:Total runtime is 0.10964651505152384 minutes
+2025-08-02 20:11:26,452:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:26,452:INFO:Initializing create_model()
+2025-08-02 20:11:26,452:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=ada, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:26,452:INFO:Checking exceptions
+2025-08-02 20:11:26,452:INFO:Importing libraries
+2025-08-02 20:11:26,452:INFO:Copying training dataset
+2025-08-02 20:11:26,454:INFO:Defining folds
+2025-08-02 20:11:26,454:INFO:Declaring metric variables
+2025-08-02 20:11:26,454:INFO:Importing untrained model
+2025-08-02 20:11:26,454:INFO:Ada Boost Classifier Imported successfully
+2025-08-02 20:11:26,454:INFO:Starting cross validation
+2025-08-02 20:11:26,455:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:26,467:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,467:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,467:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,469:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,469:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,471:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,471:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,473:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,476:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,478:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\ensemble\_weight_boosting.py:519: FutureWarning: The SAMME.R algorithm (the default) is deprecated and will be removed in 1.6. Use the SAMME algorithm to circumvent this warning.
+  warnings.warn(
+
+2025-08-02 20:11:26,597:INFO:Calculating mean and std
+2025-08-02 20:11:26,598:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,599:INFO:Uploading results into container
+2025-08-02 20:11:26,600:INFO:Uploading model into container now
+2025-08-02 20:11:26,600:INFO:_master_model_container: 9
+2025-08-02 20:11:26,600:INFO:_display_container: 2
+2025-08-02 20:11:26,600:INFO:AdaBoostClassifier(algorithm='SAMME.R', estimator=None, learning_rate=1.0,
+                   n_estimators=50, random_state=123)
+2025-08-02 20:11:26,600:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:26,663:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:26,663:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,665:INFO:Initializing Gradient Boosting Classifier
+2025-08-02 20:11:26,665:INFO:Total runtime is 0.11320211092631022 minutes
+2025-08-02 20:11:26,665:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:26,665:INFO:Initializing create_model()
+2025-08-02 20:11:26,665:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=gbc, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:26,665:INFO:Checking exceptions
+2025-08-02 20:11:26,665:INFO:Importing libraries
+2025-08-02 20:11:26,665:INFO:Copying training dataset
+2025-08-02 20:11:26,667:INFO:Defining folds
+2025-08-02 20:11:26,667:INFO:Declaring metric variables
+2025-08-02 20:11:26,667:INFO:Importing untrained model
+2025-08-02 20:11:26,668:INFO:Gradient Boosting Classifier Imported successfully
+2025-08-02 20:11:26,668:INFO:Starting cross validation
+2025-08-02 20:11:26,668:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:26,867:INFO:Calculating mean and std
+2025-08-02 20:11:26,867:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,868:INFO:Uploading results into container
+2025-08-02 20:11:26,869:INFO:Uploading model into container now
+2025-08-02 20:11:26,869:INFO:_master_model_container: 10
+2025-08-02 20:11:26,869:INFO:_display_container: 2
+2025-08-02 20:11:26,869:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=123, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2025-08-02 20:11:26,869:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:26,941:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:26,941:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,943:INFO:Initializing Linear Discriminant Analysis
+2025-08-02 20:11:26,943:INFO:Total runtime is 0.11783123811086019 minutes
+2025-08-02 20:11:26,943:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:26,943:INFO:Initializing create_model()
+2025-08-02 20:11:26,943:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=lda, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:26,943:INFO:Checking exceptions
+2025-08-02 20:11:26,943:INFO:Importing libraries
+2025-08-02 20:11:26,943:INFO:Copying training dataset
+2025-08-02 20:11:26,945:INFO:Defining folds
+2025-08-02 20:11:26,945:INFO:Declaring metric variables
+2025-08-02 20:11:26,945:INFO:Importing untrained model
+2025-08-02 20:11:26,945:INFO:Linear Discriminant Analysis Imported successfully
+2025-08-02 20:11:26,945:INFO:Starting cross validation
+2025-08-02 20:11:26,946:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:26,992:INFO:Calculating mean and std
+2025-08-02 20:11:26,993:INFO:Creating metrics dataframe
+2025-08-02 20:11:26,994:INFO:Uploading results into container
+2025-08-02 20:11:26,994:INFO:Uploading model into container now
+2025-08-02 20:11:26,994:INFO:_master_model_container: 11
+2025-08-02 20:11:26,994:INFO:_display_container: 2
+2025-08-02 20:11:26,995:INFO:LinearDiscriminantAnalysis(covariance_estimator=None, n_components=None,
+                           priors=None, shrinkage=None, solver='svd',
+                           store_covariance=False, tol=0.0001)
+2025-08-02 20:11:26,995:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:27,055:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:27,055:INFO:Creating metrics dataframe
+2025-08-02 20:11:27,057:INFO:Initializing Extra Trees Classifier
+2025-08-02 20:11:27,057:INFO:Total runtime is 0.11973486741383871 minutes
+2025-08-02 20:11:27,057:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:27,058:INFO:Initializing create_model()
+2025-08-02 20:11:27,058:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=et, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:27,058:INFO:Checking exceptions
+2025-08-02 20:11:27,058:INFO:Importing libraries
+2025-08-02 20:11:27,058:INFO:Copying training dataset
+2025-08-02 20:11:27,060:INFO:Defining folds
+2025-08-02 20:11:27,060:INFO:Declaring metric variables
+2025-08-02 20:11:27,060:INFO:Importing untrained model
+2025-08-02 20:11:27,060:INFO:Extra Trees Classifier Imported successfully
+2025-08-02 20:11:27,060:INFO:Starting cross validation
+2025-08-02 20:11:27,060:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:27,284:INFO:Calculating mean and std
+2025-08-02 20:11:27,284:INFO:Creating metrics dataframe
+2025-08-02 20:11:27,284:INFO:Uploading results into container
+2025-08-02 20:11:27,284:INFO:Uploading model into container now
+2025-08-02 20:11:27,284:INFO:_master_model_container: 12
+2025-08-02 20:11:27,284:INFO:_display_container: 2
+2025-08-02 20:11:27,284:INFO:ExtraTreesClassifier(bootstrap=False, ccp_alpha=0.0, class_weight=None,
+                     criterion='gini', max_depth=None, max_features='sqrt',
+                     max_leaf_nodes=None, max_samples=None,
+                     min_impurity_decrease=0.0, min_samples_leaf=1,
+                     min_samples_split=2, min_weight_fraction_leaf=0.0,
+                     monotonic_cst=None, n_estimators=100, n_jobs=-1,
+                     oob_score=False, random_state=123, verbose=0,
+                     warm_start=False)
+2025-08-02 20:11:27,284:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:27,353:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:27,353:INFO:Creating metrics dataframe
+2025-08-02 20:11:27,353:INFO:Initializing Extreme Gradient Boosting
+2025-08-02 20:11:27,353:INFO:Total runtime is 0.12467632691065471 minutes
+2025-08-02 20:11:27,353:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:27,353:INFO:Initializing create_model()
+2025-08-02 20:11:27,353:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=xgboost, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:27,353:INFO:Checking exceptions
+2025-08-02 20:11:27,353:INFO:Importing libraries
+2025-08-02 20:11:27,353:INFO:Copying training dataset
+2025-08-02 20:11:27,353:INFO:Defining folds
+2025-08-02 20:11:27,353:INFO:Declaring metric variables
+2025-08-02 20:11:27,353:INFO:Importing untrained model
+2025-08-02 20:11:27,353:INFO:Extreme Gradient Boosting Imported successfully
+2025-08-02 20:11:27,353:INFO:Starting cross validation
+2025-08-02 20:11:27,353:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:27,522:INFO:Calculating mean and std
+2025-08-02 20:11:27,522:INFO:Creating metrics dataframe
+2025-08-02 20:11:27,522:INFO:Uploading results into container
+2025-08-02 20:11:27,522:INFO:Uploading model into container now
+2025-08-02 20:11:27,522:INFO:_master_model_container: 13
+2025-08-02 20:11:27,522:INFO:_display_container: 2
+2025-08-02 20:11:27,522:INFO:XGBClassifier(base_score=None, booster='gbtree', callbacks=None,
+              colsample_bylevel=None, colsample_bynode=None,
+              colsample_bytree=None, device='cpu', early_stopping_rounds=None,
+              enable_categorical=False, eval_metric=None, feature_types=None,
+              feature_weights=None, gamma=None, grow_policy=None,
+              importance_type=None, interaction_constraints=None,
+              learning_rate=None, max_bin=None, max_cat_threshold=None,
+              max_cat_to_onehot=None, max_delta_step=None, max_depth=None,
+              max_leaves=None, min_child_weight=None, missing=nan,
+              monotone_constraints=None, multi_strategy=None, n_estimators=None,
+              n_jobs=-1, num_parallel_tree=None, ...)
+2025-08-02 20:11:27,522:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:27,604:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:27,604:INFO:Creating metrics dataframe
+2025-08-02 20:11:27,604:INFO:Initializing Light Gradient Boosting Machine
+2025-08-02 20:11:27,604:INFO:Total runtime is 0.12885209321975707 minutes
+2025-08-02 20:11:27,604:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:27,604:INFO:Initializing create_model()
+2025-08-02 20:11:27,604:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=lightgbm, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:27,604:INFO:Checking exceptions
+2025-08-02 20:11:27,604:INFO:Importing libraries
+2025-08-02 20:11:27,604:INFO:Copying training dataset
+2025-08-02 20:11:27,614:INFO:Defining folds
+2025-08-02 20:11:27,614:INFO:Declaring metric variables
+2025-08-02 20:11:27,614:INFO:Importing untrained model
+2025-08-02 20:11:27,614:INFO:Light Gradient Boosting Machine Imported successfully
+2025-08-02 20:11:27,614:INFO:Starting cross validation
+2025-08-02 20:11:27,616:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:28,542:INFO:Calculating mean and std
+2025-08-02 20:11:28,543:INFO:Creating metrics dataframe
+2025-08-02 20:11:28,545:INFO:Uploading results into container
+2025-08-02 20:11:28,545:INFO:Uploading model into container now
+2025-08-02 20:11:28,545:INFO:_master_model_container: 14
+2025-08-02 20:11:28,545:INFO:_display_container: 2
+2025-08-02 20:11:28,548:INFO:LGBMClassifier(boosting_type='gbdt', class_weight=None, colsample_bytree=1.0,
+               importance_type='split', learning_rate=0.1, max_depth=-1,
+               min_child_samples=20, min_child_weight=0.001, min_split_gain=0.0,
+               n_estimators=100, n_jobs=-1, num_leaves=31, objective=None,
+               random_state=123, reg_alpha=0.0, reg_lambda=0.0, subsample=1.0,
+               subsample_for_bin=200000, subsample_freq=0)
+2025-08-02 20:11:28,548:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:28,626:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:28,626:INFO:Creating metrics dataframe
+2025-08-02 20:11:28,632:INFO:Initializing Dummy Classifier
+2025-08-02 20:11:28,632:INFO:Total runtime is 0.14598364830017088 minutes
+2025-08-02 20:11:28,632:INFO:SubProcess create_model() called ==================================
+2025-08-02 20:11:28,632:INFO:Initializing create_model()
+2025-08-02 20:11:28,632:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=dummy, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000021820628E10>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:28,632:INFO:Checking exceptions
+2025-08-02 20:11:28,632:INFO:Importing libraries
+2025-08-02 20:11:28,632:INFO:Copying training dataset
+2025-08-02 20:11:28,634:INFO:Defining folds
+2025-08-02 20:11:28,634:INFO:Declaring metric variables
+2025-08-02 20:11:28,634:INFO:Importing untrained model
+2025-08-02 20:11:28,634:INFO:Dummy Classifier Imported successfully
+2025-08-02 20:11:28,634:INFO:Starting cross validation
+2025-08-02 20:11:28,634:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-08-02 20:11:28,653:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,654:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,655:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,655:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,658:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,660:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,660:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,660:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,665:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,665:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\_classification.py:1509: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+2025-08-02 20:11:28,680:INFO:Calculating mean and std
+2025-08-02 20:11:28,680:INFO:Creating metrics dataframe
+2025-08-02 20:11:28,680:INFO:Uploading results into container
+2025-08-02 20:11:28,680:INFO:Uploading model into container now
+2025-08-02 20:11:28,680:INFO:_master_model_container: 15
+2025-08-02 20:11:28,680:INFO:_display_container: 2
+2025-08-02 20:11:28,680:INFO:DummyClassifier(constant=None, random_state=123, strategy='prior')
+2025-08-02 20:11:28,680:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:28,746:INFO:SubProcess create_model() end ==================================
+2025-08-02 20:11:28,746:INFO:Creating metrics dataframe
+2025-08-02 20:11:28,753:WARNING:C:\Users\Noure\AppData\Local\Programs\Python\Python311\Lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py:339: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  .applymap(highlight_cols, subset=["TT (Sec)"])
+
+2025-08-02 20:11:28,754:INFO:Initializing create_model()
+2025-08-02 20:11:28,754:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x00000218471F25D0>, estimator=LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False), fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-08-02 20:11:28,754:INFO:Checking exceptions
+2025-08-02 20:11:28,755:INFO:Importing libraries
+2025-08-02 20:11:28,755:INFO:Copying training dataset
+2025-08-02 20:11:28,757:INFO:Defining folds
+2025-08-02 20:11:28,757:INFO:Declaring metric variables
+2025-08-02 20:11:28,757:INFO:Importing untrained model
+2025-08-02 20:11:28,757:INFO:Declaring custom model
+2025-08-02 20:11:28,757:INFO:Logistic Regression Imported successfully
+2025-08-02 20:11:28,757:INFO:Cross validation set to False
+2025-08-02 20:11:28,757:INFO:Fitting Model
+2025-08-02 20:11:28,767:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-02 20:11:28,767:INFO:create_model() successfully completed......................................
+2025-08-02 20:11:28,848:INFO:_master_model_container: 15
+2025-08-02 20:11:28,848:INFO:_display_container: 2
+2025-08-02 20:11:28,848:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2025-08-02 20:11:28,848:INFO:compare_models() successfully completed......................................
+2025-08-02 20:11:28,850:INFO:Initializing save_model()
+2025-08-02 20:11:28,850:INFO:save_model(model=LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=123, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False), model_name=best_diabetes_model, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\Noure\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                ('categorical_imputer',
+                 TransformerWrapper(exclude=None, include=[],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='most_frequent')))],
+         verbose=False), verbose=True, use_case=MLUsecase.CLASSIFICATION, kwargs={})
+2025-08-02 20:11:28,850:INFO:Adding model into prep_pipe
+2025-08-02 20:11:28,854:INFO:best_diabetes_model.pkl saved in current working directory
+2025-08-02 20:11:28,858:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(exclude=None,
+                                    include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer(add_indicator=False,
+                                                              copy=True,
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='mean'))),
+                (...
+                                                              fill_value=None,
+                                                              keep_empty_features=False,
+                                                              missing_values=nan,
+                                                              strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(C=1.0, class_weight=None, dual=False,
+                                    fit_intercept=True, intercept_scaling=1,
+                                    l1_ratio=None, max_iter=1000,
+                                    multi_class='auto', n_jobs=None,
+                                    penalty='l2', random_state=123,
+                                    solver='lbfgs', tol=0.0001, verbose=0,
+                                    warm_start=False))],
+         verbose=False)
+2025-08-02 20:11:28,858:INFO:save_model() successfully completed......................................
+2025-08-02 20:12:00,890:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:12:00,890:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:12:00,890:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:12:00,890:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:12:01,623:INFO:Initializing load_model()
+2025-08-02 20:12:01,623:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:12:23,976:INFO:Initializing load_model()
+2025-08-02 20:12:23,976:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:12:24,216:INFO:Initializing load_model()
+2025-08-02 20:12:24,216:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:12:24,247:INFO:Initializing predict_model()
+2025-08-02 20:12:24,248:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001953B9E8A10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001953CB84C20>)
+2025-08-02 20:12:24,248:INFO:Checking exceptions
+2025-08-02 20:12:24,249:INFO:Preloading libraries
+2025-08-02 20:12:24,249:INFO:Set up data.
+2025-08-02 20:12:24,261:INFO:Set up index.
+2025-08-02 20:13:45,380:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:13:45,380:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:13:45,380:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:13:45,380:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:13:45,855:INFO:Initializing load_model()
+2025-08-02 20:13:45,855:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:13:51,953:INFO:Initializing load_model()
+2025-08-02 20:13:51,953:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:13:51,983:INFO:Initializing predict_model()
+2025-08-02 20:13:51,983:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44937ECD0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79DE40>)
+2025-08-02 20:13:51,983:INFO:Checking exceptions
+2025-08-02 20:13:51,984:INFO:Preloading libraries
+2025-08-02 20:13:51,984:INFO:Set up data.
+2025-08-02 20:13:51,993:INFO:Set up index.
+2025-08-02 20:15:02,409:INFO:Initializing load_model()
+2025-08-02 20:15:02,409:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:15:26,941:INFO:Initializing load_model()
+2025-08-02 20:15:26,941:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:15:26,993:INFO:Initializing predict_model()
+2025-08-02 20:15:26,993:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A4732AB090>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79D1C0>)
+2025-08-02 20:15:26,993:INFO:Checking exceptions
+2025-08-02 20:15:26,994:INFO:Preloading libraries
+2025-08-02 20:15:26,994:INFO:Set up data.
+2025-08-02 20:15:27,001:INFO:Set up index.
+2025-08-02 20:17:11,055:INFO:Initializing load_model()
+2025-08-02 20:17:11,055:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:18:17,064:INFO:Initializing load_model()
+2025-08-02 20:18:17,064:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:18:23,304:INFO:Initializing load_model()
+2025-08-02 20:18:23,305:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:18:23,324:INFO:Initializing predict_model()
+2025-08-02 20:18:23,324:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44937DF10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A470EF7560>)
+2025-08-02 20:18:23,324:INFO:Checking exceptions
+2025-08-02 20:18:23,324:INFO:Preloading libraries
+2025-08-02 20:18:23,325:INFO:Set up data.
+2025-08-02 20:18:23,329:INFO:Set up index.
+2025-08-02 20:18:37,410:INFO:Initializing load_model()
+2025-08-02 20:18:37,410:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:18:37,437:INFO:Initializing predict_model()
+2025-08-02 20:18:37,437:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A449374790>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79D760>)
+2025-08-02 20:18:37,437:INFO:Checking exceptions
+2025-08-02 20:18:37,437:INFO:Preloading libraries
+2025-08-02 20:18:37,437:INFO:Set up data.
+2025-08-02 20:18:37,441:INFO:Set up index.
+2025-08-02 20:18:56,627:INFO:Initializing load_model()
+2025-08-02 20:18:56,627:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:18:56,658:INFO:Initializing predict_model()
+2025-08-02 20:18:56,658:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44924D910>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A449247100>)
+2025-08-02 20:18:56,658:INFO:Checking exceptions
+2025-08-02 20:18:56,658:INFO:Preloading libraries
+2025-08-02 20:18:56,658:INFO:Set up data.
+2025-08-02 20:18:56,671:INFO:Set up index.
+2025-08-02 20:18:59,232:INFO:Initializing load_model()
+2025-08-02 20:18:59,232:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:18:59,248:INFO:Initializing predict_model()
+2025-08-02 20:18:59,248:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A449389810>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A4731289A0>)
+2025-08-02 20:18:59,248:INFO:Checking exceptions
+2025-08-02 20:18:59,248:INFO:Preloading libraries
+2025-08-02 20:18:59,248:INFO:Set up data.
+2025-08-02 20:18:59,260:INFO:Set up index.
+2025-08-02 20:19:12,336:INFO:Initializing load_model()
+2025-08-02 20:19:12,336:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:19:12,359:INFO:Initializing predict_model()
+2025-08-02 20:19:12,359:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44938BE50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A473128EA0>)
+2025-08-02 20:19:12,359:INFO:Checking exceptions
+2025-08-02 20:19:12,359:INFO:Preloading libraries
+2025-08-02 20:19:12,361:INFO:Set up data.
+2025-08-02 20:19:12,364:INFO:Set up index.
+2025-08-02 20:19:17,295:INFO:Initializing load_model()
+2025-08-02 20:19:17,295:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:19:17,318:INFO:Initializing predict_model()
+2025-08-02 20:19:17,318:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A47310F890>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A473128EA0>)
+2025-08-02 20:19:17,319:INFO:Checking exceptions
+2025-08-02 20:19:17,319:INFO:Preloading libraries
+2025-08-02 20:19:17,320:INFO:Set up data.
+2025-08-02 20:19:17,328:INFO:Set up index.
+2025-08-02 20:19:25,329:INFO:Initializing load_model()
+2025-08-02 20:19:25,329:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:19:25,362:INFO:Initializing predict_model()
+2025-08-02 20:19:25,363:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44938C190>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A473128E00>)
+2025-08-02 20:19:25,363:INFO:Checking exceptions
+2025-08-02 20:19:25,363:INFO:Preloading libraries
+2025-08-02 20:19:25,363:INFO:Set up data.
+2025-08-02 20:19:25,363:INFO:Set up index.
+2025-08-02 20:19:31,254:INFO:Initializing load_model()
+2025-08-02 20:19:31,254:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:19:31,275:INFO:Initializing predict_model()
+2025-08-02 20:19:31,275:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A47310DF90>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79F060>)
+2025-08-02 20:19:31,275:INFO:Checking exceptions
+2025-08-02 20:19:31,275:INFO:Preloading libraries
+2025-08-02 20:19:31,275:INFO:Set up data.
+2025-08-02 20:19:31,280:INFO:Set up index.
+2025-08-02 20:19:35,337:INFO:Initializing load_model()
+2025-08-02 20:19:35,337:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:19:35,359:INFO:Initializing predict_model()
+2025-08-02 20:19:35,359:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44937BF50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A4731289A0>)
+2025-08-02 20:19:35,359:INFO:Checking exceptions
+2025-08-02 20:19:35,359:INFO:Preloading libraries
+2025-08-02 20:19:35,359:INFO:Set up data.
+2025-08-02 20:19:35,371:INFO:Set up index.
+2025-08-02 20:19:39,283:INFO:Initializing load_model()
+2025-08-02 20:19:39,283:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:03,299:INFO:Initializing load_model()
+2025-08-02 20:22:03,299:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:10,215:INFO:Initializing load_model()
+2025-08-02 20:22:10,215:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:10,465:INFO:Initializing load_model()
+2025-08-02 20:22:10,466:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:10,681:INFO:Initializing load_model()
+2025-08-02 20:22:10,681:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:10,935:INFO:Initializing load_model()
+2025-08-02 20:22:10,935:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:16,041:INFO:Initializing load_model()
+2025-08-02 20:22:16,041:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:20,786:INFO:Initializing load_model()
+2025-08-02 20:22:20,786:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:21,048:INFO:Initializing load_model()
+2025-08-02 20:22:21,048:INFO:load_model(model_name=N:\try PyCaret\best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:21,078:INFO:Initializing predict_model()
+2025-08-02 20:22:21,078:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A47312EC10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A4732B54E0>)
+2025-08-02 20:22:21,079:INFO:Checking exceptions
+2025-08-02 20:22:21,079:INFO:Preloading libraries
+2025-08-02 20:22:21,080:INFO:Set up data.
+2025-08-02 20:22:21,081:INFO:Set up index.
+2025-08-02 20:22:42,715:INFO:Initializing load_model()
+2025-08-02 20:22:42,715:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:48,651:INFO:Initializing load_model()
+2025-08-02 20:22:48,651:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:22:48,688:INFO:Initializing predict_model()
+2025-08-02 20:22:48,688:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A449389150>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79DEE0>)
+2025-08-02 20:22:48,688:INFO:Checking exceptions
+2025-08-02 20:22:48,690:INFO:Preloading libraries
+2025-08-02 20:22:48,690:INFO:Set up data.
+2025-08-02 20:22:48,696:INFO:Set up index.
+2025-08-02 20:24:27,338:INFO:Initializing load_model()
+2025-08-02 20:24:27,338:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:24:33,026:INFO:Initializing load_model()
+2025-08-02 20:24:33,026:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:24:33,051:INFO:Initializing predict_model()
+2025-08-02 20:24:33,052:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A449391710>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A4731282C0>)
+2025-08-02 20:24:33,052:INFO:Checking exceptions
+2025-08-02 20:24:33,052:INFO:Preloading libraries
+2025-08-02 20:24:33,052:INFO:Set up data.
+2025-08-02 20:24:33,058:INFO:Set up index.
+2025-08-02 20:25:38,293:INFO:Initializing load_model()
+2025-08-02 20:25:38,299:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:25:38,347:INFO:Initializing predict_model()
+2025-08-02 20:25:38,348:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44938DB10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A472864C20>)
+2025-08-02 20:25:38,349:INFO:Checking exceptions
+2025-08-02 20:25:38,349:INFO:Preloading libraries
+2025-08-02 20:25:38,350:INFO:Set up data.
+2025-08-02 20:25:38,361:INFO:Set up index.
+2025-08-02 20:25:41,051:INFO:Initializing load_model()
+2025-08-02 20:25:41,051:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:25:41,061:INFO:Initializing predict_model()
+2025-08-02 20:25:41,061:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44938BAD0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A473128400>)
+2025-08-02 20:25:41,061:INFO:Checking exceptions
+2025-08-02 20:25:41,061:INFO:Preloading libraries
+2025-08-02 20:25:41,062:INFO:Set up data.
+2025-08-02 20:25:41,063:INFO:Set up index.
+2025-08-02 20:25:54,465:INFO:Initializing load_model()
+2025-08-02 20:25:54,465:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:27:38,215:INFO:Initializing load_model()
+2025-08-02 20:27:38,216:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:27:57,850:INFO:Initializing load_model()
+2025-08-02 20:27:57,850:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:27:57,894:INFO:Initializing predict_model()
+2025-08-02 20:27:57,894:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A44937FE50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A46EF92E80>)
+2025-08-02 20:27:57,894:INFO:Checking exceptions
+2025-08-02 20:27:57,894:INFO:Preloading libraries
+2025-08-02 20:27:57,894:INFO:Set up data.
+2025-08-02 20:27:57,905:INFO:Set up index.
+2025-08-02 20:29:41,148:INFO:Initializing load_model()
+2025-08-02 20:29:41,149:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:30:10,537:INFO:Initializing load_model()
+2025-08-02 20:30:10,537:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:31:00,887:INFO:Initializing load_model()
+2025-08-02 20:31:00,887:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:31:43,058:INFO:Initializing load_model()
+2025-08-02 20:31:43,058:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:33:07,601:INFO:Initializing load_model()
+2025-08-02 20:33:07,601:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:33:07,636:INFO:Initializing predict_model()
+2025-08-02 20:33:07,637:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A4493956D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79CE00>)
+2025-08-02 20:33:07,637:INFO:Checking exceptions
+2025-08-02 20:33:07,637:INFO:Preloading libraries
+2025-08-02 20:33:07,637:INFO:Set up data.
+2025-08-02 20:33:07,641:INFO:Set up index.
+2025-08-02 20:33:39,975:INFO:Initializing load_model()
+2025-08-02 20:33:39,975:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:33:40,010:INFO:Initializing predict_model()
+2025-08-02 20:33:40,011:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A449439750>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79CD60>)
+2025-08-02 20:33:40,011:INFO:Checking exceptions
+2025-08-02 20:33:40,013:INFO:Preloading libraries
+2025-08-02 20:33:40,015:INFO:Set up data.
+2025-08-02 20:33:40,022:INFO:Set up index.
+2025-08-02 20:33:42,818:INFO:Initializing load_model()
+2025-08-02 20:33:42,818:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:33:42,833:INFO:Initializing predict_model()
+2025-08-02 20:33:42,833:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A449375B10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79DEE0>)
+2025-08-02 20:33:42,833:INFO:Checking exceptions
+2025-08-02 20:33:42,833:INFO:Preloading libraries
+2025-08-02 20:33:42,834:INFO:Set up data.
+2025-08-02 20:33:42,834:INFO:Set up index.
+2025-08-02 20:33:43,470:INFO:Initializing load_model()
+2025-08-02 20:33:43,470:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:33:43,483:INFO:Initializing predict_model()
+2025-08-02 20:33:43,483:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001A47312CE50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001A44A79D4E0>)
+2025-08-02 20:33:43,483:INFO:Checking exceptions
+2025-08-02 20:33:43,483:INFO:Preloading libraries
+2025-08-02 20:33:43,483:INFO:Set up data.
+2025-08-02 20:33:43,484:INFO:Set up index.
+2025-08-02 20:34:50,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:34:50,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:34:50,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:34:50,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:34:50,769:INFO:Initializing load_model()
+2025-08-02 20:34:50,769:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:34:50,801:INFO:Initializing predict_model()
+2025-08-02 20:34:50,801:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x000001E19B52E850>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x000001E1C22A3BA0>)
+2025-08-02 20:34:50,801:INFO:Checking exceptions
+2025-08-02 20:34:50,801:INFO:Preloading libraries
+2025-08-02 20:34:50,801:INFO:Set up data.
+2025-08-02 20:34:50,801:INFO:Set up index.
+2025-08-02 20:36:33,612:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:36:33,612:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:36:33,612:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:36:33,612:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-08-02 20:36:34,088:INFO:Initializing load_model()
+2025-08-02 20:36:34,104:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:36:40,722:INFO:Initializing load_model()
+2025-08-02 20:36:40,722:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:36:40,731:INFO:Initializing predict_model()
+2025-08-02 20:36:40,731:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018DE138F250>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018DB8D58FE0>)
+2025-08-02 20:36:40,731:INFO:Checking exceptions
+2025-08-02 20:36:40,732:INFO:Preloading libraries
+2025-08-02 20:36:40,732:INFO:Set up data.
+2025-08-02 20:36:40,734:INFO:Set up index.
+2025-08-02 20:37:00,650:INFO:Initializing load_model()
+2025-08-02 20:37:00,651:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:37:00,673:INFO:Initializing predict_model()
+2025-08-02 20:37:00,673:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F1098D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018DB8EE9080>)
+2025-08-02 20:37:00,673:INFO:Checking exceptions
+2025-08-02 20:37:00,673:INFO:Preloading libraries
+2025-08-02 20:37:00,673:INFO:Set up data.
+2025-08-02 20:37:00,684:INFO:Set up index.
+2025-08-02 20:37:03,163:INFO:Initializing load_model()
+2025-08-02 20:37:03,163:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:37:03,193:INFO:Initializing predict_model()
+2025-08-02 20:37:03,193:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F12CF90>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034E700>)
+2025-08-02 20:37:03,194:INFO:Checking exceptions
+2025-08-02 20:37:03,195:INFO:Preloading libraries
+2025-08-02 20:37:03,195:INFO:Set up data.
+2025-08-02 20:37:03,195:INFO:Set up index.
+2025-08-02 20:37:06,708:INFO:Initializing load_model()
+2025-08-02 20:37:06,708:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:37:06,744:INFO:Initializing predict_model()
+2025-08-02 20:37:06,744:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F129B50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034DB20>)
+2025-08-02 20:37:06,744:INFO:Checking exceptions
+2025-08-02 20:37:06,744:INFO:Preloading libraries
+2025-08-02 20:37:06,744:INFO:Set up data.
+2025-08-02 20:37:06,752:INFO:Set up index.
+2025-08-02 20:38:00,762:INFO:Initializing load_model()
+2025-08-02 20:38:00,762:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:38:10,321:INFO:Initializing load_model()
+2025-08-02 20:38:10,321:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:38:10,340:INFO:Initializing predict_model()
+2025-08-02 20:38:10,340:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F11EED0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018DE137C860>)
+2025-08-02 20:38:10,340:INFO:Checking exceptions
+2025-08-02 20:38:10,340:INFO:Preloading libraries
+2025-08-02 20:38:10,340:INFO:Set up data.
+2025-08-02 20:38:10,340:INFO:Set up index.
+2025-08-02 20:38:28,162:INFO:Initializing load_model()
+2025-08-02 20:38:28,162:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:38:28,184:INFO:Initializing predict_model()
+2025-08-02 20:38:28,184:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F12EA90>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034EA20>)
+2025-08-02 20:38:28,185:INFO:Checking exceptions
+2025-08-02 20:38:28,185:INFO:Preloading libraries
+2025-08-02 20:38:28,185:INFO:Set up data.
+2025-08-02 20:38:28,191:INFO:Set up index.
+2025-08-02 20:38:29,438:INFO:Initializing load_model()
+2025-08-02 20:38:29,438:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:38:29,469:INFO:Initializing predict_model()
+2025-08-02 20:38:29,470:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018DB8D4F050>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034DB20>)
+2025-08-02 20:38:29,470:INFO:Checking exceptions
+2025-08-02 20:38:29,470:INFO:Preloading libraries
+2025-08-02 20:38:29,470:INFO:Set up data.
+2025-08-02 20:38:29,470:INFO:Set up index.
+2025-08-02 20:38:30,731:INFO:Initializing load_model()
+2025-08-02 20:38:30,731:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:38:30,757:INFO:Initializing predict_model()
+2025-08-02 20:38:30,757:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F10B350>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034F060>)
+2025-08-02 20:38:30,758:INFO:Checking exceptions
+2025-08-02 20:38:30,758:INFO:Preloading libraries
+2025-08-02 20:38:30,759:INFO:Set up data.
+2025-08-02 20:38:30,764:INFO:Set up index.
+2025-08-02 20:39:44,707:INFO:Initializing load_model()
+2025-08-02 20:39:44,707:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:39:51,422:INFO:Initializing load_model()
+2025-08-02 20:39:51,422:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:39:51,454:INFO:Initializing predict_model()
+2025-08-02 20:39:51,455:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F124C10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034D800>)
+2025-08-02 20:39:51,455:INFO:Checking exceptions
+2025-08-02 20:39:51,455:INFO:Preloading libraries
+2025-08-02 20:39:51,456:INFO:Set up data.
+2025-08-02 20:39:51,462:INFO:Set up index.
+2025-08-02 20:40:06,809:INFO:Initializing load_model()
+2025-08-02 20:40:06,809:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:40:06,834:INFO:Initializing predict_model()
+2025-08-02 20:40:06,835:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F10B410>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034EFC0>)
+2025-08-02 20:40:06,835:INFO:Checking exceptions
+2025-08-02 20:40:06,835:INFO:Preloading libraries
+2025-08-02 20:40:06,836:INFO:Set up data.
+2025-08-02 20:40:06,844:INFO:Set up index.
+2025-08-02 20:40:08,331:INFO:Initializing load_model()
+2025-08-02 20:40:08,331:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:40:08,373:INFO:Initializing predict_model()
+2025-08-02 20:40:08,374:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8EDC6190>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018DE137C860>)
+2025-08-02 20:40:08,374:INFO:Checking exceptions
+2025-08-02 20:40:08,375:INFO:Preloading libraries
+2025-08-02 20:40:08,376:INFO:Set up data.
+2025-08-02 20:40:08,382:INFO:Set up index.
+2025-08-02 20:40:17,092:INFO:Initializing load_model()
+2025-08-02 20:40:17,092:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:40:17,103:INFO:Initializing predict_model()
+2025-08-02 20:40:17,103:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018DB8EE5B10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034F1A0>)
+2025-08-02 20:40:17,113:INFO:Checking exceptions
+2025-08-02 20:40:17,113:INFO:Preloading libraries
+2025-08-02 20:40:17,113:INFO:Set up data.
+2025-08-02 20:40:17,114:INFO:Set up index.
+2025-08-02 20:41:04,819:INFO:Initializing load_model()
+2025-08-02 20:41:04,821:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:41:10,985:INFO:Initializing load_model()
+2025-08-02 20:41:10,986:INFO:load_model(model_name=best_diabetes_model, platform=None, authentication=None, verbose=True)
+2025-08-02 20:41:11,004:INFO:Initializing predict_model()
+2025-08-02 20:41:11,004:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000018D8F10EA50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Pregnancies', 'Glucose',
+                                             'BloodPressure', 'SkinThickness',
+                                             'Insulin', 'BMI',
+                                             'DiabetesPedigreeFunction',
+                                             'Age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('trained_model',
+                 LogisticRegression(max_iter=1000, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018D9034EFC0>)
+2025-08-02 20:41:11,004:INFO:Checking exceptions
+2025-08-02 20:41:11,004:INFO:Preloading libraries
+2025-08-02 20:41:11,005:INFO:Set up data.
+2025-08-02 20:41:11,011:INFO:Set up index.
